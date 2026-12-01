@@ -1,0 +1,6 @@
+{
+  "name": "Dimensi Tiga XII — Geometri Ruang Interaktif",
+  "description": "Media pembelajaran interaktif Matematika SMA Kelas XII materi Dimensi Tiga (Jarak dan Sudut dalam Ruang) dengan simulasi manipulasi objek 3D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
